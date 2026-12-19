@@ -8,7 +8,7 @@ import type {
   NeighbourhoodPriority,
   OfficerDecisionRecord,
   SituationBrief,
-} from '../types.ts';
+} from './types.ts';
 
 /**
  * SWARNA'S MODULE: Google Gemini AI Integration Service

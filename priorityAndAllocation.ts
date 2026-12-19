@@ -7,7 +7,7 @@ import type {
   NeighbourhoodPriority,
   PriorityLevel,
   ResourcePool,
-} from '../types.ts';
+} from './types.ts';
 
 /**
  * HASINI'S MODULE: Emergency Priority Calculation & Deterministic Resource Allocation

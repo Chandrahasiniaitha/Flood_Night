@@ -2,7 +2,7 @@ import type {
   AllocationRecommendation,
   OfficerDecisionRecord,
   ResourcePool,
-} from '../types.ts';
+} from './types.ts';
 
 /**
  * HASINI'S MODULE: Officer Approval System

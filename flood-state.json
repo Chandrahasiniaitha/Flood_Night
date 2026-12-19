@@ -1,0 +1,1760 @@
+{
+  "scenarioName": "Midnight Urban Flood Exercise (Simulated Synthetic Data)",
+  "referenceClockIso": "2026-12-18T16:43:46.952Z",
+  "rawReports": [
+    {
+      "id": "REP-017",
+      "channel": "WhatsApp",
+      "message": "Urgent update from another volunteer near Uppal bus stand. Approximately 18 residents are stranded because floodwater is rising. Two elderly people require immediate rescue. Nearby roads are becoming inaccessible. Please send rescue assistance.",
+      "timestamp": "2026-12-18T16:43:30.000Z",
+      "neighbourhood": "Uppal",
+      "locationDetail": "Near Uppal bus stand (restored synthetic demo record — no GPS)",
+      "latitude": null,
+      "longitude": null,
+      "coordinateSource": null,
+      "affectedPeople": 18,
+      "originalAffectedPeople": 18,
+      "affectedPeopleHistory": [],
+      "severity": "High",
+      "verificationStatus": "Needs Location",
+      "isSimulated": true,
+      "ageMinutes": 0,
+      "isLate": false,
+      "isMissingLocation": false,
+      "isMissingCoordinates": true,
+      "missingFields": [
+        "Exact GPS coordinates"
+      ],
+      "incidentId": "INC-014",
+      "duplicateOfId": "REP-016",
+      "duplicateMatchReason": "Same landmark (Near Uppal bus stand) · 2m apart · Confirmed duplicate of REP-016 (restored synthetic demo record)",
+      "duplicateReviewStatus": "Confirmed Duplicate",
+      "reliabilityScore": 37,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+12/32): Unverified social/WhatsApp message",
+        "Location Completeness (+10/20): Neighbourhood known; coordinates missing (does not imply false report)",
+        "Independent Corroboration (+0/25): Held outside mapped corroboration until location/coordinates are verified",
+        "Information Freshness (+15/15): Recent report (0m old)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 12,
+          "maxPoints": 32,
+          "detail": "Unverified social/WhatsApp message"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 10,
+          "maxPoints": 20,
+          "detail": "Neighbourhood known; coordinates missing (does not imply false report)"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Held outside mapped corroboration until location/coordinates are verified"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 15,
+          "maxPoints": 15,
+          "detail": "Recent report (0m old)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "geminiAnalysis": {
+        "extractedLocation": "Near Uppal bus stand",
+        "matchedNeighbourhood": "Uppal",
+        "peopleAffected": 18,
+        "severity": "High",
+        "emergencyStatus": "Confirmed duplicate of REP-016 (restored synthetic demo record)",
+        "missingInformation": [
+          "Exact GPS coordinates"
+        ],
+        "verificationSuggestions": [
+          "Keep linked to REP-016 to avoid double-counting the 18 estimated affected people.",
+          "Verify exact coordinates near Uppal bus stand once for the shared incident."
+        ],
+        "aiSummary": "Restored synthetic demo record (confirmed duplicate of REP-016): second volunteer report of approximately 18 stranded residents near Uppal bus stand.",
+        "analyzedByGemini": false
+      }
+    },
+    {
+      "id": "REP-015",
+      "channel": "WhatsApp",
+      "message": "Flood water rising near Boduppal main road junction, approximately 22 people affected and awaiting evacuation assistance.",
+      "timestamp": "2026-12-18T16:43:28.002Z",
+      "neighbourhood": "Boduppal",
+      "locationDetail": "Boduppal main road junction",
+      "latitude": 17.4139,
+      "longitude": 78.5783,
+      "affectedPeople": 22,
+      "severity": "High",
+      "verificationStatus": "Verified",
+      "isSimulated": true,
+      "ageMinutes": 0,
+      "isLate": false,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-015",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 55,
+      "reliabilityCategory": "Moderate Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+12/32): Unverified social/WhatsApp message",
+        "Location Completeness (+20/20): Neighbourhood and verified synthetic neighbourhood-center pin supplied (approximate)",
+        "Independent Corroboration (+0/25): Single-source report so far; awaiting independent corroboration",
+        "Information Freshness (+15/15): Recent report (0m old)",
+        "Verification & Consistency (+8/8): Confirmed by officer or field verification"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 12,
+          "maxPoints": 32,
+          "detail": "Unverified social/WhatsApp message"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and verified synthetic neighbourhood-center pin supplied (approximate)"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Single-source report so far; awaiting independent corroboration"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 15,
+          "maxPoints": 15,
+          "detail": "Recent report (0m old)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 8,
+          "maxPoints": 8,
+          "detail": "Confirmed by officer or field verification"
+        }
+      ],
+      "geminiAnalysis": {
+        "extractedLocation": "Boduppal main road junction",
+        "matchedNeighbourhood": "Boduppal",
+        "peopleAffected": 22,
+        "severity": "High",
+        "emergencyStatus": "Evacuation assistance requested",
+        "missingInformation": [
+          "Exact coordinates"
+        ],
+        "verificationSuggestions": [
+          "Contact reporting party to confirm water levels at Boduppal main road junction",
+          "Dispatch rescue team to Boduppal for the 22 reported individuals"
+        ],
+        "aiSummary": "Flood water is rising near Boduppal main road junction, with 22 people reported awaiting evacuation assistance.",
+        "analyzedByGemini": true
+      },
+      "coordinateSource": "synthetic_center",
+      "originalAffectedPeople": 22,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-016",
+      "channel": "WhatsApp",
+      "message": "Emergency alert from a local volunteer near Uppal bus stand. Approximately 18 people are stranded due to rising floodwater. Two elderly residents need immediate assistance. Roads are becoming inaccessible. Rescue support is urgently required.",
+      "timestamp": "2026-12-18T16:42:00.000Z",
+      "neighbourhood": "Uppal",
+      "locationDetail": "Near Uppal bus stand (restored synthetic demo record — no GPS)",
+      "latitude": null,
+      "longitude": null,
+      "coordinateSource": null,
+      "affectedPeople": 18,
+      "originalAffectedPeople": 18,
+      "affectedPeopleHistory": [],
+      "severity": "High",
+      "verificationStatus": "Needs Location",
+      "isSimulated": true,
+      "ageMinutes": 2,
+      "isLate": false,
+      "isMissingLocation": false,
+      "isMissingCoordinates": true,
+      "missingFields": [
+        "Exact GPS coordinates"
+      ],
+      "incidentId": "INC-014",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 37,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+12/32): Unverified social/WhatsApp message",
+        "Location Completeness (+10/20): Neighbourhood known; coordinates missing (does not imply false report)",
+        "Independent Corroboration (+0/25): Held outside mapped corroboration until location/coordinates are verified",
+        "Information Freshness (+15/15): Recent report (2m old)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 12,
+          "maxPoints": 32,
+          "detail": "Unverified social/WhatsApp message"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 10,
+          "maxPoints": 20,
+          "detail": "Neighbourhood known; coordinates missing (does not imply false report)"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Held outside mapped corroboration until location/coordinates are verified"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 15,
+          "maxPoints": 15,
+          "detail": "Recent report (2m old)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "geminiAnalysis": {
+        "extractedLocation": "Near Uppal bus stand",
+        "matchedNeighbourhood": "Uppal",
+        "peopleAffected": 18,
+        "severity": "High",
+        "emergencyStatus": "Immediate rescue assistance required (restored synthetic demo record)",
+        "missingInformation": [
+          "Exact GPS coordinates"
+        ],
+        "verificationSuggestions": [
+          "Verify exact street/GPS location near Uppal bus stand before dispatching rescue boats.",
+          "Prioritize assistance for the two elderly residents reported stranded."
+        ],
+        "aiSummary": "Restored synthetic demo record: approximately 18 people stranded near Uppal bus stand with rising floodwater and two elderly residents needing immediate assistance.",
+        "analyzedByGemini": false
+      }
+    },
+    {
+      "id": "REP-014",
+      "channel": "WhatsApp",
+      "message": "Location: Ramanthapur main road. Approximately 35 people affected. Two elderly people require immediate assistance. Heavy waterlogging. Rising water levels.",
+      "timestamp": "2026-12-18T15:34:21.924Z",
+      "neighbourhood": "Ramanthapur",
+      "locationDetail": "Ramanthapur main road",
+      "latitude": null,
+      "longitude": null,
+      "affectedPeople": 35,
+      "severity": "High",
+      "verificationStatus": "Needs Location",
+      "isSimulated": true,
+      "ageMinutes": 69,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": true,
+      "missingFields": [
+        "Exact GPS coordinates"
+      ],
+      "incidentId": "INC-013",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 22,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+12/32): Unverified social/WhatsApp message",
+        "Location Completeness (+10/20): Neighbourhood known; coordinates missing (does not imply false report)",
+        "Independent Corroboration (+0/25): Held outside mapped corroboration until location/coordinates are verified",
+        "Information Freshness (+0/15): Late/outdated report (69m old; kept visible for context)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 12,
+          "maxPoints": 32,
+          "detail": "Unverified social/WhatsApp message"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 10,
+          "maxPoints": 20,
+          "detail": "Neighbourhood known; coordinates missing (does not imply false report)"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Held outside mapped corroboration until location/coordinates are verified"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (69m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "geminiAnalysis": {
+        "extractedLocation": "Ramanthapur main road",
+        "matchedNeighbourhood": "Ramanthapur",
+        "peopleAffected": 35,
+        "severity": "High",
+        "emergencyStatus": "Immediate assistance required",
+        "missingInformation": [
+          "Exact coordinates"
+        ],
+        "verificationSuggestions": [
+          "Contact reporting party to confirm precise location on Ramanthapur main road",
+          "Dispatch rescue team for the two elderly individuals"
+        ],
+        "aiSummary": "Unverified report of heavy waterlogging and 35 affected people on Ramanthapur main road, with two elderly individuals needing immediate assistance.",
+        "analyzedByGemini": true
+      },
+      "coordinateSource": null,
+      "originalAffectedPeople": 35,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-002",
+      "channel": "WhatsApp",
+      "message": "Urgent! Flood water entering ground floor homes by Uppal bus stop. Over 20 people stuck waiting for rescue!",
+      "timestamp": "2026-12-18T15:29:01.192Z",
+      "neighbourhood": "Uppal",
+      "locationDetail": "Uppal Bus Stop lane",
+      "latitude": null,
+      "longitude": null,
+      "affectedPeople": 20,
+      "severity": "High",
+      "verificationStatus": "Needs Location",
+      "isSimulated": true,
+      "ageMinutes": 75,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": true,
+      "missingFields": [
+        "Exact GPS coordinates"
+      ],
+      "incidentId": "INC-012",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 22,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+12/32): Unverified social/WhatsApp message",
+        "Location Completeness (+10/20): Neighbourhood known; coordinates missing (does not imply false report)",
+        "Independent Corroboration (+0/25): Held outside mapped corroboration until location/coordinates are verified",
+        "Information Freshness (+0/15): Late/outdated report (75m old; kept visible for context)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 12,
+          "maxPoints": 32,
+          "detail": "Unverified social/WhatsApp message"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 10,
+          "maxPoints": 20,
+          "detail": "Neighbourhood known; coordinates missing (does not imply false report)"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Held outside mapped corroboration until location/coordinates are verified"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (75m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "coordinateSource": null,
+      "originalAffectedPeople": 20,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-007",
+      "channel": "Volunteer",
+      "message": "Confirmed stranded bus near Malakpet railway bridge. 18 passengers waiting on roof, water depth waist-to-chest high.",
+      "timestamp": "2026-12-18T15:28:01.192Z",
+      "neighbourhood": "Malakpet",
+      "locationDetail": "Malakpet Railway Bridge South",
+      "latitude": 17.3733,
+      "longitude": 78.4984,
+      "affectedPeople": 18,
+      "severity": "High",
+      "verificationStatus": "Verified",
+      "isSimulated": true,
+      "ageMinutes": 76,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-009",
+      "duplicateOfId": "REP-006",
+      "duplicateMatchReason": "Same neighbourhood (Malakpet) · 4m apart · 26% keyword overlap (High severity)",
+      "duplicateReviewStatus": "Auto-Clustered",
+      "reliabilityScore": 68,
+      "reliabilityCategory": "Moderate Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+25/32): Trained field volunteer report",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+15/25): Supported by 1 verified-location independent channel(s) and 1 linked cluster report(s)",
+        "Information Freshness (+0/15): Late/outdated report (76m old; kept visible for context)",
+        "Verification & Consistency (+8/8): Confirmed by officer or field verification"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 25,
+          "maxPoints": 32,
+          "detail": "Trained field volunteer report"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 15,
+          "maxPoints": 25,
+          "detail": "Supported by 1 verified-location independent channel(s) and 1 linked cluster report(s)"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (76m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 8,
+          "maxPoints": 8,
+          "detail": "Confirmed by officer or field verification"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 18,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-012",
+      "channel": "WhatsApp",
+      "message": "Please send boat! Water rising inside dark lane near old water tank, 12 family members including two infants on terrace, battery at 4%.",
+      "timestamp": "2026-12-18T15:27:01.192Z",
+      "neighbourhood": null,
+      "locationDetail": "Near old water tank (neighbourhood not stated)",
+      "latitude": null,
+      "longitude": null,
+      "affectedPeople": 12,
+      "severity": "High",
+      "verificationStatus": "Needs Location",
+      "isSimulated": true,
+      "ageMinutes": 77,
+      "isLate": true,
+      "isMissingLocation": true,
+      "isMissingCoordinates": true,
+      "missingFields": [
+        "Neighbourhood / area name",
+        "Exact GPS coordinates"
+      ],
+      "incidentId": "INC-011",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 12,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+12/32): Unverified social/WhatsApp message",
+        "Location Completeness (+0/20): Location missing; held in verification queue (does not imply false report)",
+        "Independent Corroboration (+0/25): Held outside mapped corroboration until location/coordinates are verified",
+        "Information Freshness (+0/15): Late/outdated report (77m old; kept visible for context)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 12,
+          "maxPoints": 32,
+          "detail": "Unverified social/WhatsApp message"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 0,
+          "maxPoints": 20,
+          "detail": "Location missing; held in verification queue (does not imply false report)"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Held outside mapped corroboration until location/coordinates are verified"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (77m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "coordinateSource": null,
+      "originalAffectedPeople": 12,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-001",
+      "channel": "Volunteer",
+      "message": "Water is entering houses near Uppal bus stop. Around 24 people including elderly residents are stuck on ground floors. Please send boat assistance immediately.",
+      "timestamp": "2026-12-18T15:25:01.192Z",
+      "neighbourhood": "Uppal",
+      "locationDetail": "Near Uppal Bus Stop, Main Road",
+      "latitude": 17.4058,
+      "longitude": 78.5591,
+      "affectedPeople": 24,
+      "severity": "High",
+      "verificationStatus": "Pending Verification",
+      "isSimulated": true,
+      "ageMinutes": 79,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-010",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 55,
+      "reliabilityCategory": "Moderate Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+25/32): Trained field volunteer report",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+10/25): Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)",
+        "Information Freshness (+0/15): Late/outdated report (79m old; kept visible for context)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 25,
+          "maxPoints": 32,
+          "detail": "Trained field volunteer report"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 10,
+          "maxPoints": 25,
+          "detail": "Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (79m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 24,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-006",
+      "channel": "Phone Call",
+      "message": "Railway underbridge in Malakpet is completely submerged. About 18 people on a stranded bus roof need evacuation.",
+      "timestamp": "2026-12-18T15:24:01.192Z",
+      "neighbourhood": "Malakpet",
+      "locationDetail": "Malakpet Railway Underbridge",
+      "latitude": 17.3728,
+      "longitude": 78.4979,
+      "affectedPeople": 18,
+      "severity": "High",
+      "verificationStatus": "Pending Verification",
+      "isSimulated": true,
+      "ageMinutes": 80,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-009",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 52,
+      "reliabilityCategory": "Moderate Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+17/32): Direct emergency phone call",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+15/25): Supported by 1 verified-location independent channel(s) and 1 linked cluster report(s)",
+        "Information Freshness (+0/15): Late/outdated report (80m old; kept visible for context)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 17,
+          "maxPoints": 32,
+          "detail": "Direct emergency phone call"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 15,
+          "maxPoints": 25,
+          "detail": "Supported by 1 verified-location independent channel(s) and 1 linked cluster report(s)"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (80m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 18,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-003",
+      "channel": "Emergency Control Room",
+      "message": "Control Room dispatch log confirms water rising rapidly at Uppal X-Road & bus depot. Power cut reported; 28 citizens stranded across 2 lanes.",
+      "timestamp": "2026-12-18T15:22:01.192Z",
+      "neighbourhood": "Uppal",
+      "locationDetail": "Uppal X-Road & Bus Depot",
+      "latitude": 17.4066,
+      "longitude": 78.5602,
+      "affectedPeople": 28,
+      "severity": "High",
+      "verificationStatus": "Verified",
+      "isSimulated": true,
+      "ageMinutes": 82,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-008",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 70,
+      "reliabilityCategory": "High Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+32/32): Emergency Control Room dispatch log",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+10/25): Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)",
+        "Information Freshness (+0/15): Late/outdated report (82m old; kept visible for context)",
+        "Verification & Consistency (+8/8): Confirmed by officer or field verification"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 32,
+          "maxPoints": 32,
+          "detail": "Emergency Control Room dispatch log"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 10,
+          "maxPoints": 25,
+          "detail": "Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (82m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 8,
+          "maxPoints": 8,
+          "detail": "Confirmed by officer or field verification"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 28,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-004",
+      "channel": "Emergency Control Room",
+      "message": "Chest-deep storm drain overflow near LB Nagar Ring Road underpass. 32 commuters and shopkeepers trapped on elevated median.",
+      "timestamp": "2026-12-18T15:21:01.192Z",
+      "neighbourhood": "LB Nagar",
+      "locationDetail": "LB Nagar Ring Road Underpass",
+      "latitude": 17.3457,
+      "longitude": 78.5522,
+      "affectedPeople": 32,
+      "severity": "High",
+      "verificationStatus": "Verified",
+      "isSimulated": true,
+      "ageMinutes": 83,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-007",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 42,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+32/32): Emergency Control Room dispatch log",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+10/25): Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)",
+        "Information Freshness (+0/15): Late/outdated report (83m old; kept visible for context)",
+        "Verification & Consistency (-20/8): Active contradiction with another report in the same neighbourhood"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 32,
+          "maxPoints": 32,
+          "detail": "Emergency Control Room dispatch log"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 10,
+          "maxPoints": 25,
+          "detail": "Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (83m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": -20,
+          "maxPoints": 8,
+          "detail": "Active contradiction with another report in the same neighbourhood"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 32,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-005",
+      "channel": "WhatsApp",
+      "message": "Passed LB Nagar main junction 10 mins ago, water levels look low and traffic is moving slowly.",
+      "timestamp": "2026-12-18T15:19:01.192Z",
+      "neighbourhood": "LB Nagar",
+      "locationDetail": "LB Nagar Junction",
+      "latitude": 17.3471,
+      "longitude": 78.5505,
+      "affectedPeople": 0,
+      "severity": "Low",
+      "verificationStatus": "Contradiction Flagged",
+      "isSimulated": true,
+      "ageMinutes": 85,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-006",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 22,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+12/32): Unverified social/WhatsApp message",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+10/25): Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)",
+        "Information Freshness (+0/15): Late/outdated report (85m old; kept visible for context)",
+        "Verification & Consistency (-20/8): Active contradiction with another report in the same neighbourhood"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 12,
+          "maxPoints": 32,
+          "detail": "Unverified social/WhatsApp message"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 10,
+          "maxPoints": 25,
+          "detail": "Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (85m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": -20,
+          "maxPoints": 8,
+          "detail": "Active contradiction with another report in the same neighbourhood"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 0,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-009",
+      "channel": "Volunteer",
+      "message": "Musi overflow reaching Amberpet low-lying lanes. Water waist-deep in 2 streets; roughly 16 people asking for assistance.",
+      "timestamp": "2026-12-18T15:14:01.192Z",
+      "neighbourhood": "Amberpet",
+      "locationDetail": "Amberpet Riverside Colony",
+      "latitude": 17.3921,
+      "longitude": 78.5142,
+      "affectedPeople": 16,
+      "severity": "High",
+      "verificationStatus": "Contradiction Flagged",
+      "isSimulated": true,
+      "ageMinutes": 90,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-005",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 35,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+25/32): Trained field volunteer report",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+10/25): Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)",
+        "Information Freshness (+0/15): Late/outdated report (90m old; kept visible for context)",
+        "Verification & Consistency (-20/8): Active contradiction with another report in the same neighbourhood"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 25,
+          "maxPoints": 32,
+          "detail": "Trained field volunteer report"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 10,
+          "maxPoints": 25,
+          "detail": "Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (90m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": -20,
+          "maxPoints": 8,
+          "detail": "Active contradiction with another report in the same neighbourhood"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 16,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-011",
+      "channel": "Volunteer",
+      "message": "Minor street waterlogging near Kukatpally Housing Board circle. Drains active; 5 elderly residents requested precautionary check.",
+      "timestamp": "2026-12-18T15:11:01.192Z",
+      "neighbourhood": "Kukatpally",
+      "locationDetail": "KPHB Circle",
+      "latitude": 17.4948,
+      "longitude": 78.3996,
+      "affectedPeople": 5,
+      "severity": "Low",
+      "verificationStatus": "Verified",
+      "isSimulated": true,
+      "ageMinutes": 93,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-004",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 53,
+      "reliabilityCategory": "Moderate Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+25/32): Trained field volunteer report",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+0/25): Single-source report so far; awaiting independent corroboration",
+        "Information Freshness (+0/15): Late/outdated report (93m old; kept visible for context)",
+        "Verification & Consistency (+8/8): Confirmed by officer or field verification"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 25,
+          "maxPoints": 32,
+          "detail": "Trained field volunteer report"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Single-source report so far; awaiting independent corroboration"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (93m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 8,
+          "maxPoints": 8,
+          "detail": "Confirmed by officer or field verification"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 5,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-010",
+      "channel": "WhatsApp",
+      "message": "Amberpet main temple road is draining fine, only ankle-deep puddles near shops.",
+      "timestamp": "2026-12-18T14:47:01.192Z",
+      "neighbourhood": "Amberpet",
+      "locationDetail": "Amberpet Main Road",
+      "latitude": 17.3935,
+      "longitude": 78.5159,
+      "affectedPeople": 2,
+      "severity": "Low",
+      "verificationStatus": "Contradiction Flagged",
+      "isSimulated": true,
+      "ageMinutes": 117,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-003",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 22,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+12/32): Unverified social/WhatsApp message",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+10/25): Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)",
+        "Information Freshness (+0/15): Late/outdated report (117m old; kept visible for context)",
+        "Verification & Consistency (-20/8): Active contradiction with another report in the same neighbourhood"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 12,
+          "maxPoints": 32,
+          "detail": "Unverified social/WhatsApp message"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 10,
+          "maxPoints": 25,
+          "detail": "Supported by 1 verified-location independent channel(s) and 0 linked cluster report(s)"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (117m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": -20,
+          "maxPoints": 8,
+          "detail": "Active contradiction with another report in the same neighbourhood"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 2,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-008",
+      "channel": "Phone Call",
+      "message": "Knee-deep water entering basement apartments behind Dilsukhnagar Metro station. Around 14 residents moved to first floor.",
+      "timestamp": "2026-12-18T14:41:01.192Z",
+      "neighbourhood": "Dilsukhnagar",
+      "locationDetail": "Behind Dilsukhnagar Metro Station",
+      "latitude": 17.3688,
+      "longitude": 78.5247,
+      "affectedPeople": 14,
+      "severity": "Medium",
+      "verificationStatus": "Pending Verification",
+      "isSimulated": true,
+      "ageMinutes": 123,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": false,
+      "missingFields": [],
+      "incidentId": "INC-002",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 37,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+17/32): Direct emergency phone call",
+        "Location Completeness (+20/20): Neighbourhood and exact GPS coordinates supplied",
+        "Independent Corroboration (+0/25): Single-source report so far; awaiting independent corroboration",
+        "Information Freshness (+0/15): Late/outdated report (123m old; kept visible for context)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 17,
+          "maxPoints": 32,
+          "detail": "Direct emergency phone call"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 20,
+          "maxPoints": 20,
+          "detail": "Neighbourhood and exact GPS coordinates supplied"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Single-source report so far; awaiting independent corroboration"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (123m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "coordinateSource": "exact_gps",
+      "originalAffectedPeople": 14,
+      "affectedPeopleHistory": []
+    },
+    {
+      "id": "REP-013",
+      "channel": "Phone Call",
+      "message": "Caller disconnected after reporting flooding near Dilsukhnagar fruit market lane, around 9 people stranded.",
+      "timestamp": "2026-12-18T14:19:01.192Z",
+      "neighbourhood": "Dilsukhnagar",
+      "locationDetail": "Fruit Market Lane (no GPS pin)",
+      "latitude": null,
+      "longitude": null,
+      "affectedPeople": 9,
+      "severity": "Medium",
+      "verificationStatus": "Needs Location",
+      "isSimulated": true,
+      "ageMinutes": 145,
+      "isLate": true,
+      "isMissingLocation": false,
+      "isMissingCoordinates": true,
+      "missingFields": [
+        "Exact GPS coordinates"
+      ],
+      "incidentId": "INC-001",
+      "duplicateOfId": null,
+      "duplicateMatchReason": null,
+      "duplicateReviewStatus": "Unique",
+      "reliabilityScore": 27,
+      "reliabilityCategory": "Low Reliability",
+      "reliabilityReasons": [
+        "Source Verification (+17/32): Direct emergency phone call",
+        "Location Completeness (+10/20): Neighbourhood known; coordinates missing (does not imply false report)",
+        "Independent Corroboration (+0/25): Held outside mapped corroboration until location/coordinates are verified",
+        "Information Freshness (+0/15): Late/outdated report (145m old; kept visible for context)",
+        "Verification & Consistency (+0/8): Awaiting officer verification; no contradiction detected"
+      ],
+      "reliabilityBreakdown": [
+        {
+          "factor": "Source Verification",
+          "points": 17,
+          "maxPoints": 32,
+          "detail": "Direct emergency phone call"
+        },
+        {
+          "factor": "Location Completeness",
+          "points": 10,
+          "maxPoints": 20,
+          "detail": "Neighbourhood known; coordinates missing (does not imply false report)"
+        },
+        {
+          "factor": "Independent Corroboration",
+          "points": 0,
+          "maxPoints": 25,
+          "detail": "Held outside mapped corroboration until location/coordinates are verified"
+        },
+        {
+          "factor": "Information Freshness",
+          "points": 0,
+          "maxPoints": 15,
+          "detail": "Late/outdated report (145m old; kept visible for context)"
+        },
+        {
+          "factor": "Verification & Consistency",
+          "points": 0,
+          "maxPoints": 8,
+          "detail": "Awaiting officer verification; no contradiction detected"
+        }
+      ],
+      "coordinateSource": null,
+      "originalAffectedPeople": 9,
+      "affectedPeopleHistory": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "CTR-REP-004-REP-005",
+      "neighbourhood": "LB Nagar",
+      "reportAId": "REP-004",
+      "reportBId": "REP-005",
+      "reportAChannel": "Emergency Control Room",
+      "reportBChannel": "WhatsApp",
+      "reportATimestamp": "2026-12-18T15:21:01.192Z",
+      "reportBTimestamp": "2026-12-18T15:19:01.192Z",
+      "reportAReliability": 42,
+      "reportBReliability": 22,
+      "reportASummary": "Chest-deep storm drain overflow near LB Nagar Ring Road underpass. 32 commuters and shopkeepers trapped on elevated median.",
+      "reportBSummary": "Passed LB Nagar main junction 10 mins ago, water levels look low and traffic is moving slowly.",
+      "reportASeverity": "High",
+      "reportBSeverity": "Low",
+      "reason": "Severity disagreement in LB Nagar: REP-004 (Emergency Control Room) reports High flooding while REP-005 (WhatsApp) reports Low water levels.",
+      "verificationGuidance": "Confirm water depth at specific street landmarks in LB Nagar before committing heavy boat assets.",
+      "resolved": false
+    },
+    {
+      "id": "CTR-REP-009-REP-010",
+      "neighbourhood": "Amberpet",
+      "reportAId": "REP-009",
+      "reportBId": "REP-010",
+      "reportAChannel": "Volunteer",
+      "reportBChannel": "WhatsApp",
+      "reportATimestamp": "2026-12-18T15:14:01.192Z",
+      "reportBTimestamp": "2026-12-18T14:47:01.192Z",
+      "reportAReliability": 35,
+      "reportBReliability": 22,
+      "reportASummary": "Musi overflow reaching Amberpet low-lying lanes. Water waist-deep in 2 streets; roughly 16 people asking for assistance.",
+      "reportBSummary": "Amberpet main temple road is draining fine, only ankle-deep puddles near shops.",
+      "reportASeverity": "High",
+      "reportBSeverity": "Low",
+      "reason": "Severity disagreement in Amberpet: REP-009 (Volunteer) reports High flooding while REP-010 (WhatsApp) reports Low water levels.",
+      "verificationGuidance": "Confirm water depth at specific street landmarks in Amberpet before committing heavy boat assets.",
+      "resolved": false
+    }
+  ],
+  "manualDuplicateOverrides": {
+    "REP-017": "confirm"
+  },
+  "resources": {
+    "totalBoats": 3,
+    "totalTeams": 2,
+    "allocatedBoats": 0,
+    "allocatedTeams": 0,
+    "availableBoats": 3,
+    "availableTeams": 2
+  },
+  "recommendations": [
+    {
+      "id": "REC-UPPAL",
+      "neighbourhood": "Uppal",
+      "priorityLevel": "Critical",
+      "priorityScore": 98,
+      "maxSeverity": "High",
+      "peopleAffected": 90,
+      "confirmedPeopleAffected": 28,
+      "mappedPeopleAffected": 52,
+      "unmappedPeopleAffected": 38,
+      "uniqueIncidentCount": 4,
+      "incidentIds": [
+        "INC-008",
+        "INC-010",
+        "INC-012",
+        "INC-014"
+      ],
+      "unmappedReportIds": [
+        "REP-017",
+        "REP-016",
+        "REP-002"
+      ],
+      "hasCoordinates": true,
+      "hasContradiction": false,
+      "neededBoats": 2,
+      "neededTeams": 2,
+      "suggestedBoats": 1,
+      "suggestedTeams": 1,
+      "shortageBoats": 1,
+      "shortageTeams": 1,
+      "reason": "Critical priority (score 98) with 90 estimated affected people (28 confirmed; 52 mapped / 38 unmapped) across 4 unique incident(s) and High severity (Reports: REP-017, REP-016, REP-002, REP-001, REP-003). Fair-split allocation assigns 1 boat(s) and 1 team(s) while preserving fleet coverage for parallel neighbourhoods. Insufficient resources: needs 1 more boat(s) and 1 more team(s) beyond current available fleet. Includes unmapped report(s) [REP-017, REP-016, REP-002] kept off the map (no invented coordinates); verify location before routing units to those pins.",
+      "priorityExplanation": [
+        "90 estimated affected people (28 confirmed by officer verification) across 4 unique incident(s) (2 mapped: 52 est.; 2 unmapped awaiting GPS verification: 38 est.) (+35 pts)",
+        "Peak reported severity: High (+35 pts)",
+        "Average report reliability: 44/100 (+8 pts; unverified risk floor applied)",
+        "Freshest report age: 0m (+12 pts)",
+        "Urgent life-safety indicators detected (+8 pts)",
+        "Includes 38 est. people from unmapped report(s) [REP-017, REP-016, REP-002] in priority & allocation; held off map without invented coordinates until verified"
+      ],
+      "supportingReportIds": [
+        "REP-017",
+        "REP-016",
+        "REP-002",
+        "REP-001",
+        "REP-003"
+      ],
+      "supportingReportSummaries": [
+        {
+          "id": "REP-017",
+          "channel": "WhatsApp",
+          "reliabilityScore": 37,
+          "severity": "High",
+          "ageMinutes": 0
+        },
+        {
+          "id": "REP-016",
+          "channel": "WhatsApp",
+          "reliabilityScore": 37,
+          "severity": "High",
+          "ageMinutes": 2
+        },
+        {
+          "id": "REP-002",
+          "channel": "WhatsApp",
+          "reliabilityScore": 22,
+          "severity": "High",
+          "ageMinutes": 75
+        },
+        {
+          "id": "REP-001",
+          "channel": "Volunteer",
+          "reliabilityScore": 55,
+          "severity": "High",
+          "ageMinutes": 79
+        },
+        {
+          "id": "REP-003",
+          "channel": "Emergency Control Room",
+          "reliabilityScore": 70,
+          "severity": "High",
+          "ageMinutes": 82
+        }
+      ],
+      "averageReliability": 44,
+      "reliabilityNote": "Low reliability — unverified risk kept visible for officer check",
+      "status": "Pending approval"
+    },
+    {
+      "id": "REC-BODUPPAL",
+      "neighbourhood": "Boduppal",
+      "priorityLevel": "Critical",
+      "priorityScore": 80,
+      "maxSeverity": "High",
+      "peopleAffected": 22,
+      "confirmedPeopleAffected": 22,
+      "mappedPeopleAffected": 22,
+      "unmappedPeopleAffected": 0,
+      "uniqueIncidentCount": 1,
+      "incidentIds": [
+        "INC-015"
+      ],
+      "unmappedReportIds": [],
+      "hasCoordinates": true,
+      "hasContradiction": false,
+      "neededBoats": 1,
+      "neededTeams": 1,
+      "suggestedBoats": 1,
+      "suggestedTeams": 1,
+      "shortageBoats": 0,
+      "shortageTeams": 0,
+      "reason": "Critical priority (score 80) with 22 estimated affected people (22 confirmed) across 1 unique incident(s) and High severity (Reports: REP-015). Fair-split allocation assigns 1 boat(s) and 1 team(s) while preserving fleet coverage for parallel neighbourhoods.",
+      "priorityExplanation": [
+        "22 estimated affected people (22 confirmed by officer verification) across 1 unique incident(s) (+15 pts)",
+        "Peak reported severity: High (+35 pts)",
+        "Average report reliability: 55/100 (+10 pts; unverified risk floor applied)",
+        "Freshest report age: 0m (+12 pts)",
+        "Urgent life-safety indicators detected (+8 pts)",
+        "Mapped using predefined synthetic neighbourhood-center pin (approximate location — not exact GPS)"
+      ],
+      "supportingReportIds": [
+        "REP-015"
+      ],
+      "supportingReportSummaries": [
+        {
+          "id": "REP-015",
+          "channel": "WhatsApp",
+          "reliabilityScore": 55,
+          "severity": "High",
+          "ageMinutes": 0
+        }
+      ],
+      "averageReliability": 55,
+      "reliabilityNote": "Moderate reliability — verify exact drop-off point",
+      "status": "Pending approval"
+    },
+    {
+      "id": "REC-RAMANTHAPUR",
+      "neighbourhood": "Ramanthapur",
+      "priorityLevel": "Critical",
+      "priorityScore": 78,
+      "maxSeverity": "High",
+      "peopleAffected": 35,
+      "confirmedPeopleAffected": 0,
+      "mappedPeopleAffected": 0,
+      "unmappedPeopleAffected": 35,
+      "uniqueIncidentCount": 1,
+      "incidentIds": [
+        "INC-013"
+      ],
+      "unmappedReportIds": [
+        "REP-014"
+      ],
+      "hasCoordinates": false,
+      "hasContradiction": false,
+      "neededBoats": 2,
+      "neededTeams": 2,
+      "suggestedBoats": 1,
+      "suggestedTeams": 0,
+      "shortageBoats": 1,
+      "shortageTeams": 2,
+      "reason": "Critical priority (score 78) with 35 estimated affected people (0 confirmed; 0 mapped / 35 unmapped) across 1 unique incident(s) and High severity (Reports: REP-014). Fair-split allocation assigns 1 boat(s) and 0 team(s) while preserving fleet coverage for parallel neighbourhoods. Insufficient resources: needs 1 more boat(s) and 2 more team(s) beyond current available fleet. Location pin missing — verify exact street/GPS coordinates before final dispatch.",
+      "priorityExplanation": [
+        "35 estimated affected people (0 confirmed by officer verification) across 1 unique incident(s) (+25 pts)",
+        "Peak reported severity: High (+35 pts)",
+        "Average report reliability: 22/100 (+8 pts; unverified risk floor applied)",
+        "Freshest report age: 69m (+2 pts)",
+        "Urgent life-safety indicators detected (+8 pts)",
+        "Exact GPS coordinates missing for REP-014 — held off map and flagged unverified until officer confirms"
+      ],
+      "supportingReportIds": [
+        "REP-014"
+      ],
+      "supportingReportSummaries": [
+        {
+          "id": "REP-014",
+          "channel": "WhatsApp",
+          "reliabilityScore": 22,
+          "severity": "High",
+          "ageMinutes": 69
+        }
+      ],
+      "averageReliability": 22,
+      "reliabilityNote": "Low reliability — unverified risk kept visible for officer check",
+      "status": "Pending approval"
+    },
+    {
+      "id": "REC-LB-NAGAR",
+      "neighbourhood": "LB Nagar",
+      "priorityLevel": "Critical",
+      "priorityScore": 75,
+      "maxSeverity": "High",
+      "peopleAffected": 32,
+      "confirmedPeopleAffected": 32,
+      "mappedPeopleAffected": 32,
+      "unmappedPeopleAffected": 0,
+      "uniqueIncidentCount": 2,
+      "incidentIds": [
+        "INC-006",
+        "INC-007"
+      ],
+      "unmappedReportIds": [],
+      "hasCoordinates": true,
+      "hasContradiction": true,
+      "neededBoats": 1,
+      "neededTeams": 2,
+      "suggestedBoats": 0,
+      "suggestedTeams": 0,
+      "shortageBoats": 1,
+      "shortageTeams": 2,
+      "reason": "Critical priority (score 75) with 32 estimated affected people (32 confirmed) across 2 unique incident(s) and High severity (Reports: REP-004, REP-005). No available boats/teams remain in current pool after covering higher-ranked areas; area remains queued. Insufficient resources: needs 1 more boat(s) and 2 more team(s) beyond current available fleet. Caution: Conflicting reports exist in this area; officer verification advised alongside dispatch.",
+      "priorityExplanation": [
+        "32 estimated affected people (32 confirmed by officer verification) across 2 unique incident(s) (+22 pts)",
+        "Peak reported severity: High (+35 pts)",
+        "Average report reliability: 32/100 (+8 pts; unverified risk floor applied)",
+        "Freshest report age: 83m (+2 pts)",
+        "Urgent life-safety indicators detected (+8 pts)",
+        "Active contradiction flagged — officer verification required alongside response"
+      ],
+      "supportingReportIds": [
+        "REP-004",
+        "REP-005"
+      ],
+      "supportingReportSummaries": [
+        {
+          "id": "REP-004",
+          "channel": "Emergency Control Room",
+          "reliabilityScore": 42,
+          "severity": "High",
+          "ageMinutes": 83
+        },
+        {
+          "id": "REP-005",
+          "channel": "WhatsApp",
+          "reliabilityScore": 22,
+          "severity": "Low",
+          "ageMinutes": 85
+        }
+      ],
+      "averageReliability": 32,
+      "reliabilityNote": "Low reliability — unverified risk kept visible for officer check",
+      "status": "Pending approval"
+    },
+    {
+      "id": "REC-MALAKPET",
+      "neighbourhood": "Malakpet",
+      "priorityLevel": "High",
+      "priorityScore": 69,
+      "maxSeverity": "High",
+      "peopleAffected": 18,
+      "confirmedPeopleAffected": 18,
+      "mappedPeopleAffected": 18,
+      "unmappedPeopleAffected": 0,
+      "uniqueIncidentCount": 1,
+      "incidentIds": [
+        "INC-009"
+      ],
+      "unmappedReportIds": [],
+      "hasCoordinates": true,
+      "hasContradiction": false,
+      "neededBoats": 1,
+      "neededTeams": 1,
+      "suggestedBoats": 0,
+      "suggestedTeams": 0,
+      "shortageBoats": 1,
+      "shortageTeams": 1,
+      "reason": "High priority (score 69) with 18 estimated affected people (18 confirmed) across 1 unique incident(s) and High severity (Reports: REP-007, REP-006). No available boats/teams remain in current pool after covering higher-ranked areas; area remains queued. Insufficient resources: needs 1 more boat(s) and 1 more team(s) beyond current available fleet.",
+      "priorityExplanation": [
+        "18 estimated affected people (18 confirmed by officer verification) across 1 unique incident(s) (+13 pts)",
+        "Peak reported severity: High (+35 pts)",
+        "Average report reliability: 60/100 (+11 pts; unverified risk floor applied)",
+        "Freshest report age: 76m (+2 pts)",
+        "Urgent life-safety indicators detected (+8 pts)"
+      ],
+      "supportingReportIds": [
+        "REP-007",
+        "REP-006"
+      ],
+      "supportingReportSummaries": [
+        {
+          "id": "REP-007",
+          "channel": "Volunteer",
+          "reliabilityScore": 68,
+          "severity": "High",
+          "ageMinutes": 76
+        },
+        {
+          "id": "REP-006",
+          "channel": "Phone Call",
+          "reliabilityScore": 52,
+          "severity": "High",
+          "ageMinutes": 80
+        }
+      ],
+      "averageReliability": 60,
+      "reliabilityNote": "Moderate reliability — verify exact drop-off point",
+      "status": "Pending approval"
+    },
+    {
+      "id": "REC-AMBERPET",
+      "neighbourhood": "Amberpet",
+      "priorityLevel": "High",
+      "priorityScore": 58,
+      "maxSeverity": "High",
+      "peopleAffected": 18,
+      "confirmedPeopleAffected": 0,
+      "mappedPeopleAffected": 18,
+      "unmappedPeopleAffected": 0,
+      "uniqueIncidentCount": 2,
+      "incidentIds": [
+        "INC-003",
+        "INC-005"
+      ],
+      "unmappedReportIds": [],
+      "hasCoordinates": true,
+      "hasContradiction": true,
+      "neededBoats": 1,
+      "neededTeams": 1,
+      "suggestedBoats": 0,
+      "suggestedTeams": 0,
+      "shortageBoats": 1,
+      "shortageTeams": 1,
+      "reason": "High priority (score 58) with 18 estimated affected people (0 confirmed) across 2 unique incident(s) and High severity (Reports: REP-009, REP-010). No available boats/teams remain in current pool after covering higher-ranked areas; area remains queued. Insufficient resources: needs 1 more boat(s) and 1 more team(s) beyond current available fleet. Caution: Conflicting reports exist in this area; officer verification advised alongside dispatch.",
+      "priorityExplanation": [
+        "18 estimated affected people (0 confirmed by officer verification) across 2 unique incident(s) (+13 pts)",
+        "Peak reported severity: High (+35 pts)",
+        "Average report reliability: 29/100 (+8 pts; unverified risk floor applied)",
+        "Freshest report age: 90m (+2 pts)",
+        "Active contradiction flagged — officer verification required alongside response"
+      ],
+      "supportingReportIds": [
+        "REP-009",
+        "REP-010"
+      ],
+      "supportingReportSummaries": [
+        {
+          "id": "REP-009",
+          "channel": "Volunteer",
+          "reliabilityScore": 35,
+          "severity": "High",
+          "ageMinutes": 90
+        },
+        {
+          "id": "REP-010",
+          "channel": "WhatsApp",
+          "reliabilityScore": 22,
+          "severity": "Low",
+          "ageMinutes": 117
+        }
+      ],
+      "averageReliability": 29,
+      "reliabilityNote": "Low reliability — unverified risk kept visible for officer check",
+      "status": "Pending approval"
+    },
+    {
+      "id": "REC-DILSUKHNAGAR",
+      "neighbourhood": "Dilsukhnagar",
+      "priorityLevel": "Medium",
+      "priorityScore": 46,
+      "maxSeverity": "Medium",
+      "peopleAffected": 23,
+      "confirmedPeopleAffected": 0,
+      "mappedPeopleAffected": 14,
+      "unmappedPeopleAffected": 9,
+      "uniqueIncidentCount": 2,
+      "incidentIds": [
+        "INC-001",
+        "INC-002"
+      ],
+      "unmappedReportIds": [
+        "REP-013"
+      ],
+      "hasCoordinates": true,
+      "hasContradiction": false,
+      "neededBoats": 1,
+      "neededTeams": 1,
+      "suggestedBoats": 0,
+      "suggestedTeams": 0,
+      "shortageBoats": 1,
+      "shortageTeams": 1,
+      "reason": "Medium priority (score 46) with 23 estimated affected people (0 confirmed; 14 mapped / 9 unmapped) across 2 unique incident(s) and Medium severity (Reports: REP-008, REP-013). No available boats/teams remain in current pool after covering higher-ranked areas; area remains queued. Insufficient resources: needs 1 more boat(s) and 1 more team(s) beyond current available fleet. Includes unmapped report(s) [REP-013] kept off the map (no invented coordinates); verify location before routing units to those pins.",
+      "priorityExplanation": [
+        "23 estimated affected people (0 confirmed by officer verification) across 2 unique incident(s) (1 mapped: 14 est.; 1 unmapped awaiting GPS verification: 9 est.) (+16 pts)",
+        "Peak reported severity: Medium (+20 pts)",
+        "Average report reliability: 32/100 (+8 pts; unverified risk floor applied)",
+        "Freshest report age: 123m (+2 pts)",
+        "Includes 9 est. people from unmapped report(s) [REP-013] in priority & allocation; held off map without invented coordinates until verified"
+      ],
+      "supportingReportIds": [
+        "REP-008",
+        "REP-013"
+      ],
+      "supportingReportSummaries": [
+        {
+          "id": "REP-008",
+          "channel": "Phone Call",
+          "reliabilityScore": 37,
+          "severity": "Medium",
+          "ageMinutes": 123
+        },
+        {
+          "id": "REP-013",
+          "channel": "Phone Call",
+          "reliabilityScore": 27,
+          "severity": "Medium",
+          "ageMinutes": 145
+        }
+      ],
+      "averageReliability": 32,
+      "reliabilityNote": "Low reliability — unverified risk kept visible for officer check",
+      "status": "Pending approval"
+    },
+    {
+      "id": "REC-KUKATPALLY",
+      "neighbourhood": "Kukatpally",
+      "priorityLevel": "Low",
+      "priorityScore": 32,
+      "maxSeverity": "Low",
+      "peopleAffected": 5,
+      "confirmedPeopleAffected": 5,
+      "mappedPeopleAffected": 5,
+      "unmappedPeopleAffected": 0,
+      "uniqueIncidentCount": 1,
+      "incidentIds": [
+        "INC-004"
+      ],
+      "unmappedReportIds": [],
+      "hasCoordinates": true,
+      "hasContradiction": false,
+      "neededBoats": 0,
+      "neededTeams": 0,
+      "suggestedBoats": 0,
+      "suggestedTeams": 0,
+      "shortageBoats": 0,
+      "shortageTeams": 0,
+      "reason": "Low priority (score 32) with 5 estimated affected people (5 confirmed) across 1 unique incident(s) and Low severity (Reports: REP-011). No available boats/teams remain in current pool after covering higher-ranked areas; area remains queued.",
+      "priorityExplanation": [
+        "5 estimated affected people (5 confirmed by officer verification) across 1 unique incident(s) (+4 pts)",
+        "Peak reported severity: Low (+8 pts)",
+        "Average report reliability: 53/100 (+10 pts; unverified risk floor applied)",
+        "Freshest report age: 93m (+2 pts)",
+        "Urgent life-safety indicators detected (+8 pts)"
+      ],
+      "supportingReportIds": [
+        "REP-011"
+      ],
+      "supportingReportSummaries": [
+        {
+          "id": "REP-011",
+          "channel": "Volunteer",
+          "reliabilityScore": 53,
+          "severity": "Low",
+          "ageMinutes": 93
+        }
+      ],
+      "averageReliability": 53,
+      "reliabilityNote": "Moderate reliability — verify exact drop-off point",
+      "status": "Pending approval"
+    }
+  ],
+  "decisionHistory": [],
+  "aiBriefsByArea": {},
+  "situationBrief": {
+    "generatedAt": "2026-12-18T16:43:46.956Z",
+    "summaryText": "Current midnight flood command metrics show 15 total incoming reports yielding 14 unique incidents, 1 linked duplicate, and 4 unmapped missing-location reports. Confirmed Affected People (officer-verified mapped incidents) total 105, while Mapped Estimated Affected People stand at 161 and Unmapped Estimated Affected People total 76, bringing Total Estimated Affected People to 237. Available resources include 3 of 3 boats and 2 of 2 rescue teams.",
+    "keyRisks": [
+      "High severity flooding in Uppal supported by REP-001 and REP-003, with 52 estimated and 28 confirmed affected people.",
+      "Critical situation in Boduppal supported by REP-015, with 22 confirmed and estimated people.",
+      "Unmapped report REP-014 in Ramanthapur estimating 35 affected people with missing coordinates.",
+      "Contradictory report pair in LB Nagar involving REP-004 and REP-005 regarding severity levels."
+    ],
+    "verificationPriorities": [
+      "Verify missing coordinates for unmapped reports REP-014, REP-002, REP-012, and REP-013.",
+      "Resolve severity contradictions in LB Nagar between REP-004 and REP-005.",
+      "Resolve severity contradictions in Amberpet between REP-009 and REP-010.",
+      "Confirm actual water levels and affected counts in Uppal using supporting reports REP-001 and REP-003."
+    ],
+    "recommendedAttentionAreas": [
+      "Uppal, supported by REP-001 and REP-003, with 52 estimated and 28 confirmed affected people.",
+      "Boduppal, supported by REP-015, with 22 confirmed affected people.",
+      "Ramanthapur, supported by unmapped report REP-014, with 35 estimated affected people.",
+      "LB Nagar, supported by REP-004 and REP-005, with 32 confirmed and estimated affected people."
+    ],
+    "source": "gemini",
+    "modelUsed": "gemini-3.5-flash-lite"
+  },
+  "simulationCursor": 0
+}

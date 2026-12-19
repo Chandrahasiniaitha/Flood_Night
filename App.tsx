@@ -16,13 +16,13 @@ import {
   Users,
   X,
 } from 'lucide-react';
-import { EmergencyWatchlistAndContradictions } from './components/EmergencyWatchlistAndContradictions';
-import { FloodCharts } from './components/FloodCharts';
-import { FloodMap } from './components/FloodMap';
-import { IncomingReportsView } from './components/IncomingReportsView';
-import { OfficerApprovalsView } from './components/OfficerApprovalsView';
-import { ResourceAllocationView } from './components/ResourceAllocationView';
-import { VerificationView } from './components/VerificationView';
+import { EmergencyWatchlistAndContradictions } from './EmergencyWatchlistAndContradictions';
+import { FloodCharts } from './FloodCharts';
+import { FloodMap } from './FloodMap';
+import { IncomingReportsView } from './IncomingReportsView';
+import { OfficerApprovalsView } from './OfficerApprovalsView';
+import { ResourceAllocationView } from './ResourceAllocationView';
+import { VerificationView } from './VerificationView';
 import {
   fetchDashboard,
   generateNeighbourhoodAiBrief,

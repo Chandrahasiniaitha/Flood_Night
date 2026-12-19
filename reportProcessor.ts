@@ -7,7 +7,7 @@ import type {
   ReliabilityCategory,
   ReliabilityFactor,
   ReportChannel,
-} from '../types.ts';
+} from './types.ts';
 
 /**
  * SWARNA'S MODULE: Flood Report Processing, Duplicate Detection & Review,

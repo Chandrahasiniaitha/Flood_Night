@@ -1,4 +1,4 @@
-import type { ContradictionItem, FloodReport, FloodSeverity } from '../types.ts';
+import type { ContradictionItem, FloodReport, FloodSeverity } from './types.ts';
 
 /**
  * HASINI'S MODULE: Contradiction Management Integration

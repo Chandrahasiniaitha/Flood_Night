@@ -11,19 +11,22 @@ import type {
   ResourcePool,
   SituationBrief,
   UnverifiedWatchlistItem,
-} from '../types.ts';
+} from './types.ts';
+
 import {
   detectContradictions,
   refreshContradictionReliabilities,
-} from '../services/contradictionDetector.ts';
+} from './contradictionDetector.ts';
+
 import {
   PRIORITY_CLASSIFICATION_RULE,
   SYNTHETIC_NEIGHBOURHOOD_CENTERS,
   calculateNeighbourhoodPriorities,
   generateFairResourceAllocations,
-} from '../services/priorityAndAllocation.ts';
-import { validateDashboardConsistency } from '../services/dataValidator.ts';
-import { processReportsAndClusters } from '../services/reportProcessor.ts';
+} from './priorityAndAllocation.ts';
+
+import { validateDashboardConsistency } from './dataValidator.ts';
+import { processReportsAndClusters } from './reportProcessor.ts';
 
 /**
  * Lightweight persistent JSON file store + Realistic Synthetic Midnight Flood Dataset

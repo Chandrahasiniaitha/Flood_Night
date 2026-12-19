@@ -8,7 +8,7 @@ import type {
   IncidentCluster,
   NeighbourhoodPriority,
   ResourcePool,
-} from '../types.ts';
+} from './types.ts';
 
 /**
  * Runtime Data Consistency Validator & Area-vs-Overall Reconciliation

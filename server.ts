@@ -11,14 +11,14 @@ import {
   loadState,
   recomputePipeline,
   saveState,
-} from './server/data/store.ts';
-import { applyOfficerDecision } from './server/services/approvalManager.ts';
+} from './data/store.ts';
+import { applyOfficerDecision } from './services/approvalManager.ts';
 import {
   analyzeIncomingReportWithGemini,
   generateOfficerSituationBriefWithGemini,
   summarizeNeighbourhoodWithGemini,
-} from './server/services/geminiService.ts';
-import type { FloodReport, FloodSeverity, ReportChannel } from './server/types.ts';
+} from './services/geminiService.ts';
+import type { FloodReport, FloodSeverity, ReportChannel } from './types.ts';
 
 const PORT = Number(process.env.PORT) || 3000;
 

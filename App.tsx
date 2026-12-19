@@ -34,7 +34,7 @@ import {
   submitManualReport,
   submitOfficerDecision,
   verifyReportLocation,
-} from './services/api';
+} from './api';
 import type {
   DashboardSnapshot,
   FloodReport,
